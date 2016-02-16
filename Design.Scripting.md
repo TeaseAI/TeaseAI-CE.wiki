@@ -47,9 +47,7 @@ Notes:
  * Variables are strongly typed. If variable 'var22' is a number, you can not set text to it. (This greatly helps with script validation.)
 
 Special characters:
- * **$** Denotes a script.
- * **%** Denotes a List.
- * **#** Calls a function. If the function returns false, we stop executing that line. (and skip it's sub block.)
+ * **#** Calls a function.
  * **@** Prints variable or function results to the chat.
  * **\** Escape character, so if you want to say '#2', you write '\\#2'.
   * Can also use it to print new lines with **\n**
@@ -73,8 +71,6 @@ Parentheses **( )** can be used to send stuff to functions, or just used to mess
 The output of that would simply be "MyVar is 22" then "32".
 
 Special characters in parentheses:
- * **_**      Specifies a variable as temporary. (not saved when program is closed)
- * **_local** Specifies a variable as temporary to the current block and sub blocks.
  * **" "**    Is used to define text. For example (var = Hello) would think Hello was a variable, so you do (var = "Hello") to set the text Hello to var.
 
 
